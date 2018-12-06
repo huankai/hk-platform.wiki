@@ -1,1 +1,1 @@
-Welcome to the hk-platform wiki!
+此项目是快速搭建企业后台管理系统的基础项目，包括一揽子便捷功能如:通用增删改查，在线代码生成，统一权限管理，OAuth2.0单点登陆，分布式事务 等等，使用 Spring 全家桶如 spring-cloud-config、spring-cloud-bus、spring-cloud-oauth2、 spring-cloud-stream-kafka 、spring-security、spring-mvc 、spring-data-jdbc、spring-data-jpa、 spring-data-solr 、spring-data-redis等
